@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Ab_sub</string>
+    <string name="brand_tagline">Creative Pro Hub</string>
+    <string name="hero_badge">تفعيل رسمي وفوري • ضمان كامل المدة</string>
+    <string name="hero_title">ارتقِ بإبداعك مع Canva Pro و Gemini Pro</string>
+    <string name="hero_subtitle">اشتراكات رقمية موثوقة مفعّلة مباشرة على بريدك الشخصي بأفضل الأسعار ودعم فني متواصل.</string>
+    <string name="hero_cta_browse">استكشف الباقات</string>
+    <string name="hero_cta_how">كيف نعمل؟</string>
+    <string name="nav_store">المتجر</string>
+    <string name="nav_cart">السلة</string>
+    <string name="nav_orders">طلباتي</string>
+    <string name="nav_support">الدعم</string>
+    <string name="section_products">المنتجات الرقمية المميزة</string>
+    <string name="section_how_it_works">كيف تحصل على اشتراكك في 3 خطوات؟</string>
+    <string name="section_why_absub">لماذا يختار المبدعون Ab_sub؟</string>
+    <string name="section_faq">الأسئلة الشائعة</string>
+    <string name="action_add_to_cart">أضف إلى السلة</string>
+    <string name="action_buy_now">اطلب الآن</string>
+    <string name="action_checkout">تأكيد وإرسال الطلب</string>
+    <string name="empty_cart_title">سلة المشتريات فارغة</string>
+    <string name="empty_cart_subtitle">اختر باقة Canva Pro أو Gemini Pro للبدء فوراً.</string>
+    <string name="empty_orders_title">لا توجد طلبات حتى الآن</string>
+    <string name="empty_orders_subtitle">بعد إتمام طلبك الأول ستظهر تفاصيل التفعيل وحالته هنا.</string>
+</resources>

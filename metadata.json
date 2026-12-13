@@ -1,0 +1,6 @@
+{
+  "name": "Ab_sub",
+  "description": "Ab_sub digital subscriptions storefront for Canva Pro and Gemini Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
